@@ -1,4 +1,4 @@
-# Adapter Weather Service
+# Adapter Weather Service Wiki!
 Uses openweathermap.org to return the actual weather of a location.
 
 Endpoints :
